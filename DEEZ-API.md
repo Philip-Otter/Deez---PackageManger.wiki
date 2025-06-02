@@ -3,6 +3,9 @@
 ### Parameters
 - _filePath 
     - type: string
+### Return Value
+- integer
+    - -1 (failure) or 0 (success)
 ### Examples
 ```
 # From inside a .nut file
