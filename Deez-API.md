@@ -28,8 +28,23 @@
 # From inside a .nut file
 ...
 <install>
-    <api call="makeDirecttory">C:/Temp</api>
+    <api call="makeDirectory">C:/Temp/foo</api>
 </install>
 ...
 ```
-
+---
+## removeDirectory(string _directoryPath)
+### Parameters
+- _directoryPath
+    - type: string
+### Return Value
+- integer
+    - -1 (failure) or 0 (success)
+### Examples
+```
+# From inside a .nut file
+...
+<install>
+    <api call="removeDirectory">C:/Temp/foo</api>
+</install>
+...
